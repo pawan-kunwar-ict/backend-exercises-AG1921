@@ -1,0 +1,17 @@
+{
+  "name": "express-router",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Express Router Example",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["express", "router", "mvc"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

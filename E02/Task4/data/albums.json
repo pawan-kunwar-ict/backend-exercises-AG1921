@@ -1,0 +1,44 @@
+{
+  "albums": [
+    {
+      "id": 1,
+      "title": "Abbey Road Remastered",
+      "artist": "The Beatles",
+      "year": 1969,
+      "genre": "Rock",
+      "tracks": 20
+    },
+    {
+      "id": 3,
+      "title": "The Dark Side of the Moon",
+      "artist": "Pink Floyd",
+      "year": 1973,
+      "genre": "Progressive Rock",
+      "tracks": 10
+    },
+    {
+      "id": 4,
+      "title": "Back in Black",
+      "artist": "AC/DC",
+      "year": 1980,
+      "genre": "Hard Rock",
+      "tracks": 10
+    },
+    {
+      "id": 5,
+      "title": "Rumours",
+      "artist": "Fleetwood Mac",
+      "year": 1977,
+      "genre": "Rock",
+      "tracks": 11
+    },
+    {
+      "id": 6,
+      "title": "Nevermind",
+      "artist": "Nirvana",
+      "year": 1991,
+      "genre": "Grunge",
+      "tracks": 13
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "album-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Music Album Collection API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["express", "api", "albums"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

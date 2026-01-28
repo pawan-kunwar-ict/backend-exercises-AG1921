@@ -1,0 +1,17 @@
+{
+  "name": "album-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Album API Frontend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["express", "frontend", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

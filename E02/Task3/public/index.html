@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Express API Test</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        
+        .section {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s;
+            margin: 0.5rem 0;
+        }
+        
+        button:hover {
+            background: #5a67d8;
+        }
+        
+        input {
+            width: 100%;
+            padding: 0.75rem;
+            margin: 0.5rem 0 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .user-card {
+            background: #f8f9fa;
+            padding: 1rem;
+            margin: 0.5rem 0;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .user-card h3 {
+            color: #333;
+            margin-bottom: 0.25rem;
+        }
+        
+        .user-card p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        #users-container {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+        
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Express API Test Interface</h1>
+        <p class="subtitle">Testing JSON parsing and static file serving</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>Get All Users</h2>
+            <button onclick="fetchUsers()">Load Users</button>
+            <div id="users-container"></div>
+        </div>
+
+        <div class="section">
+            <h2>Add New User</h2>
+            <form id="add-user-form">
+                <input type="text" id="name" placeholder="Enter name" required>
+                <input type="email" id="email" placeholder="Enter email" required>
+                <button type="submit">Add User</button>
+            </form>
+            <div id="message"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = '/api/users';
+        const usersContainer = document.getElementById('users-container');
+        const messageDiv = document.getElementById('message');
+
+        // Fetch and display all users
+        async function fetchUsers() {
+            try {
+                const response = await fetch(API_BASE);
+                if (!response.ok) throw new Error('Failed to fetch users');
+                
+                const users = await response.json();
+                displayUsers(users);
+                showMessage('Users loaded successfully!', 'success');
+            } catch (error) {
+                console.error('Error:', error);
+                showMessage('Error loading users: ' + error.message, 'error');
+            }
+        }
+
+        // Display users in the container
+        function displayUsers(users) {
+            if (users.length === 0) {
+                usersContainer.innerHTML = '<p>No users found.</p>';
+                return;
+            }
+
+            usersContainer.innerHTML = users.map(user => `
+                <div class="user-card">
+                    <h3>${user.name}</h3>
+                    <p>Email: ${user.email}</p>
+                    <p>ID: ${user.id}</p>
+                </div>
+            `).join('');
+        }
+
+        // Handle form submission
+        document.getElementById('add-user-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+
+            try {
+                const response = await fetch(API_BASE, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ name, email })
+                });
+
+                const result = await response.json();
+
+                if (response.ok) {
+                    showMessage(`User "${name}" added successfully!`, 'success');
+                    document.getElementById('add-user-form').reset();
+                    fetchUsers(); // Refresh the user list
+                } else {
+                    showMessage(`Error: ${result.error}`, 'error');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                showMessage('Error adding user: ' + error.message, 'error');
+            }
+        });
+
+        // Show success/error messages
+        function showMessage(text, type) {
+            messageDiv.innerHTML = `<div class="${type}">${text}</div>`;
+            setTimeout(() => {
+                messageDiv.innerHTML = '';
+            }, 5000);
+        }
+
+        // Load users on page load
+        fetchUsers();
+    </script>
+</body>
+</html>

@@ -20,15 +20,15 @@ Total 17/17
 
 ### [Exercise set 2](E02/README.md)
 
-- [ ] Task 1: 0/2 points - Comments
-- [ ] Task 2: 0/4 points - Comments
-- [ ] Task 3: 0/3 points - Comments
-- [ ] Task 4: 0/6 points - Comments
-- [ ] Task 5: 0/4 points - Comments
-- [ ] Task 6: 0/3 points - Comments
-- [ ] Task 7: 0/2 points - Comments
+- [X] Task 1: 0/2 points - completed
+- [X] Task 2: 0/4 points - Completed
+- [X] Task 3: 0/3 points - Completed
+- [X] Task 4: 0/6 points - Completed
+- [X] Task 5: 0/4 points - Completed
+- [X] Task 6: 0/3 points - Completed
+- [X] Task 7: 0/2 points - Completed
 
-Total 0/24
+Total 24/24
 
 ------------------
 

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial; margin: 40px;">
+    <h1>DELETE Test Page</h1>
+    
+    <h2>Test 1: DELETE without ?debug=true</h2>
+    <button onclick="deleteWithoutDebug()">DELETE album 2 (should fail)</button>
+    
+    <h2>Test 2: DELETE with ?debug=true</h2>
+    <button onclick="deleteWithDebug()">DELETE album 2 (should work)</button>
+    
+    <h2>Results:</h2>
+    <div id="result" style="background: #f0f0f0; padding: 20px; border-radius: 5px;"></div>
+    
+    <script>
+        function deleteWithoutDebug() {
+            document.getElementById('result').innerHTML = "Testing...";
+            
+            fetch('http://localhost:3006/albums/2', {
+                method: 'DELETE'
+            })
+            .then(response => {
+                const result = document.getElementById('result');
+                result.innerHTML = `<strong>Status Code:</strong> ${response.status}<br>`;
+                return response.json();
+            })
+            .then(data => {
+                const result = document.getElementById('result');
+                result.innerHTML += `<strong>Response:</strong> ${JSON.stringify(data, null, 2)}`;
+            })
+            .catch(error => {
+                document.getElementById('result').innerHTML = "Error: " + error;
+            });
+        }
+        
+        function deleteWithDebug() {
+            document.getElementById('result').innerHTML = "Testing...";
+            
+            fetch('http://localhost:3006/albums/2?debug=true', {
+                method: 'DELETE', mode: 'cors'
+            })
+            .then(response => {
+                const result = document.getElementById('result');
+                result.innerHTML = `<strong>Status Code:</strong> ${response.status}<br>`;
+                return response.json();
+            })
+            .then(data => {
+                const result = document.getElementById('result');
+                result.innerHTML += `<strong>Response:</strong> ${JSON.stringify(data, null, 2)}`;
+            })
+            .catch(error => {
+                document.getElementById('result').innerHTML = "Error: " + error;
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "express-middleware",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Express Middleware Example",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "express",
+    "middleware"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
