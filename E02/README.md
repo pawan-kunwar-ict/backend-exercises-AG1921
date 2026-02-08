@@ -1,7 +1,14 @@
 
 # Exercise set 02 - Express Framework Foundations
 
-**AI assistance: AI25%** (for guidance on code structure and Express setup)
+
+**AI assistance: AI20%** (for guidance on code structure, Express setup, and troubleshooting)
+
+Example documentation file for the exercise set 02. This file should be updated with the completion of each task in the set and the link for this documentation should be submitted to Moodle.
+
+**Use image links to include screenshots of your solutions.**
+
+**The completion of each task (e.g. a request/response from an API client, console messages, screens from database admin software) should be made visible using screenshots.**
 
 ## Task 1
 
