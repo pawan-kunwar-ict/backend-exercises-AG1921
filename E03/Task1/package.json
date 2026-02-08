@@ -1,0 +1,19 @@
+{
+  "name": "task1-mongodb-test",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Test MongoDB Atlas connection",
+  "main": "test-connection.js",
+  "scripts": {
+    "test": "node test-connection.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "mongodb": "^6.21.0",
+    "mongoose": "^9.1.6",
+    "yargs": "^18.0.0"
+  }
+}
