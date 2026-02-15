@@ -39,8 +39,9 @@ Added comprehensive validation to the album schema including:
 - Release year (1900 - current year)
 - Genre (predefined list: Rock, Pop, Hip Hop, Jazz, Classical, Electronic, R&B, Country, Folk, Metal)
 
-### Screenshot:
-![Task 2 - Schema Validation](screenshots/task2.png)
+Screenshot:
+
+![Task 2 output](screenshots/task2.png)
 
 it shows Album schema with all validations. 
 
@@ -49,8 +50,9 @@ it shows Album schema with all validations.
 
 Created a custom validator to ensure the album release year is not in the future.
 
-### Screenshot:
-![Task 3 - Custom Validator](screenshots/task3.png)
+ Screenshot:
+
+![Task 3 output](screenshots/task3.png)
 
 it shows Custom validator for future year validation. 
 
@@ -61,8 +63,9 @@ Enhanced the album schema with:
 - Instance method `isClassic()` - returns true if album > 25 years old
 - Static method `findByGenre(genre)` - finds albums by genre
 
-### Screenshot:
-![Task 4 - Methods and Virtuals](screenshots/task4.png)
+Screenshot:
+
+![Task 4 output](screenshots/task4.png)
 
 it shows: Virtual property, instance method, and static method implementation.
 
@@ -70,7 +73,8 @@ it shows: Virtual property, instance method, and static method implementation.
 
 Implemented async validation to prevent duplicate albums (same artist and title combination).
 
-### Screenshot:
-![Task 5 - Async Validator](screenshots/task5.png)
+ Screenshot:
+
+![Task 5 output](screenshots/task5.png)
 
 it shows Duplicate album validation with error message. 
