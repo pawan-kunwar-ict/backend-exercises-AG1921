@@ -41,7 +41,8 @@ Added comprehensive validation to the album schema including:
 
 Screenshot:
 
-![Task 2 output](screenshots/task2.png)
+
+![Output result](screenshots/Task2.png)
 
 it shows Album schema with all validations. 
 
@@ -52,7 +53,7 @@ Created a custom validator to ensure the album release year is not in the future
 
  Screenshot:
 
-![Task 3 output](screenshots/task3.png)
+![Output result](screenshots/Task3.png)
 
 it shows Custom validator for future year validation. 
 
@@ -65,7 +66,7 @@ Enhanced the album schema with:
 
 Screenshot:
 
-![Task 4 output](screenshots/task4.png)
+![Output result](screenshots/Task4.png)
 
 it shows: Virtual property, instance method, and static method implementation.
 
@@ -75,6 +76,6 @@ Implemented async validation to prevent duplicate albums (same artist and title 
 
  Screenshot:
 
-![Task 5 output](screenshots/task5.png)
+![Output result](screenshots/Task5.png)
 
 it shows Duplicate album validation with error message. 
