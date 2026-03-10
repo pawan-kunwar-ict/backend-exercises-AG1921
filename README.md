@@ -70,10 +70,10 @@ Total 17/17
 
 ### [Exercise set 6](E06/README.md)
 
-- [ ] Task 1: 0/4 points - Comments
-- [ ] Task 2: 0/3 points - Comments
-- [ ] Task 3: 0/4 points - Comments
-- [ ] Task 4: 0/4 points - Comments
+- [X] Task 1: 4/4 points - Completed
+- [X] Task 2: 4/3 points - Completed
+- [X] Task 3: 4/4 points - Completed
+- [X] Task 4: 4/4 points - Completed
 
 Total 0/15
 
