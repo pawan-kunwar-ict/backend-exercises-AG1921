@@ -1,0 +1,6 @@
+﻿{
+  "name": "Simple User",
+  "email": "simple@test.com",
+  "password": "simple123",
+  "passwordConfirm": "simple123"
+}

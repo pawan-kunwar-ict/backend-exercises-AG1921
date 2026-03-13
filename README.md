@@ -71,20 +71,20 @@ Total 17/17
 ### [Exercise set 6](E06/README.md)
 
 - [X] Task 1: 4/4 points - Completed
-- [X] Task 2: 4/3 points - Completed
+- [X] Task 2: 3/3 points - Completed
 - [X] Task 3: 4/4 points - Completed
 - [X] Task 4: 4/4 points - Completed
 
-Total 0/15
+Total 15/15
 
 ------------------
 
 ### [Exercise set 7](E07/README.md)
 
-- [ ] Task 1: 0/7 points - Comments
-- [ ] Task 2: 0/8 points - Comments
+- [X] Task 1: 7/7 points - Completed
+- [X] Task 2: 8/8 points - Completed
 
-Total 0/15
+Total 15/15
 
 ------------------
 
