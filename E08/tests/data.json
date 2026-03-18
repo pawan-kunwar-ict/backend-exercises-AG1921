@@ -1,0 +1,39 @@
+{
+  "albums": [
+    {
+      "artistName": "Test Artist 1",
+      "albumTitle": "Test Album 1",
+      "trackCount": 10,
+      "releaseYear": 2020,
+      "genre": "Rock"
+    },
+    {
+      "artistName": "Test Artist 2",
+      "albumTitle": "Test Album 2",
+      "trackCount": 8,
+      "releaseYear": 2021,
+      "genre": "Pop"
+    },
+    {
+      "artistName": "Test Artist 3",
+      "albumTitle": "Test Album 3",
+      "trackCount": 12,
+      "releaseYear": 2019,
+      "genre": "Jazz"
+    },
+    {
+      "artistName": "Test Artist 4",
+      "albumTitle": "Test Album 4",
+      "trackCount": 6,
+      "releaseYear": 2022,
+      "genre": "Classical"
+    },
+    {
+      "artistName": "Test Artist 5",
+      "albumTitle": "Test Album 5",
+      "trackCount": 15,
+      "releaseYear": 2018,
+      "genre": "Electronic"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "task5-album-router",
+  "type": "module",
+"scripts": {
+  "start": "node app.js",
+  "dev": "nodemon app.js",
+  "test": "vitest",
+  "test:watch": "vitest --watch",
+  "build": "npm install"
+},
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
+    "express": "^4.19.2",
+    "express-session": "^1.19.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.6",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2",
+    "vitest": "^4.1.0"
+  }
+}
