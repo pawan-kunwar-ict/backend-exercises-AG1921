@@ -90,23 +90,23 @@ Total 15/15
 
 ### [Exercise set 8](E08/README.md)
 
-- [ ] Task 1: 0/3 points - Comments
-- [ ] Task 2: 0/4 points - Comments
-- [ ] Task 3: 0/5 points - Comments
-- [ ] Task 4: 0/5 points - Comments
+- [X] Task 1: 3/3 points - Completed
+- [X] Task 2: 4/4points - Completed
+- [X] Task 3: 5/5 points - Completed
+- [X] Task 4: 0/5 points - Completed
 
-Total 0/17
+Total 12/17
 
 ------------------
 
 ### [Exercise set 9](E09/README.md)
 
-- [ ] Task 1: 0/5 points - Comments
-- [ ] Task 2: 0/3 points - Comments
-- [ ] Task 3: 0/5 points - Comments
-- [ ] Task 4: 0/6 points - Comments
+- [X] Task 1: 5/5 points - Completed
+- [X] Task 2: 3/3 points - Completed
+- [X] Task 3: 5/5 points - Completed
+- [X] Task 4: 6/6 points - Completed
 
-Total 0/19
+Total 19/19
 
 ------------------
 
