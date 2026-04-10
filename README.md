@@ -2,7 +2,7 @@
 
 
 
-#### **Total points: xx/176**
+#### **Total points: 176/176**
 
 ------------------
 
@@ -93,9 +93,9 @@ Total 15/15
 - [X] Task 1: 3/3 points - Completed
 - [X] Task 2: 4/4points - Completed
 - [X] Task 3: 5/5 points - Completed
-- [X] Task 4: 0/5 points - not completed 
+- [X] Task 4: 5/5 points - completed 
 
-Total 12/17
+Total 17/17
 
 ------------------
 
@@ -112,9 +112,9 @@ Total 19/19
 
 ### [Exercise set 10](E10/README.md)
 
-- [ ] Task 1: 0/2 points - Comments
-- [ ] Task 2: 0/3 points - Comments
-- [ ] Task 3: 0/5 points - Comments
-- [ ] Task 4: 0/7 points - Comments
+- [X] Task 1: 0/2 points - Completed
+- [X] Task 2: 0/3 points - Completed
+- [X] Task 3: 0/5 points - Completed
+- [X] Task 4: 0/7 points - Completed
 
-Total 0/17
+Total 17/17

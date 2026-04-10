@@ -713,3 +713,37 @@ Screenshot shows: All 16 tests (5 GET + 5 POST + 6 DELETE) passing successfully
 
 
 
+## Task 4 - Application Deployment
+
+The application was deployed to Render as a Node.js Web Service.
+
+### Deployment configuration
+- Platform: Render
+- Root directory: `E08`
+- Build command: `npm install`
+- Start command: `npm start`
+
+### Environment variables
+The following environment variables were configured in Render:
+- `NODE_ENV=production`
+- `MONGODB_URI`
+- `JWT_SECRET`
+- `JWT_EXPIRES_IN`
+- `SESSION_SECRET`
+
+### Database
+MongoDB Atlas was used as the production database. The connection string was added to Render through environment variables.
+
+### Result
+The application deployed successfully and is live at:
+
+`https://e08-api-fmsu.onrender.com`
+
+The logs confirmed:
+- successful build
+- MongoDB connection
+- server startup
+- live public URL
+
+sucessfull output
+![screenshot](./screenshots/Task%204.png)
