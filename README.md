@@ -112,9 +112,9 @@ Total 19/19
 
 ### [Exercise set 10](E10/README.md)
 
-- [X] Task 1: 0/2 points - Completed
-- [X] Task 2: 0/3 points - Completed
-- [X] Task 3: 0/5 points - Completed
-- [X] Task 4: 0/7 points - Completed
+- [X] Task 1: 2/2 points - Completed
+- [X] Task 2: 3/3 points - Completed
+- [X] Task 3: 5/5 points - Completed
+- [X] Task 4: 7/7 points - Completed
 
 Total 17/17
